@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="screen active" id="start-screen">
+        <h1>Quiz Time!</h1>
+        <p>Test your knowledge with these fun questions!</p>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+      <div class = "screen" id = "quiz-screen">
+        <div id="quiz-header"> 
+            <h2 id="question-text">Question Text</h2>
+            <div class = "quiz-info">
+                <p>
+                    Question <span id = "current-question"></span> of <span id = "total-questions"></span>
+                </p>
+                <p>
+                    Score: <span id = "score"></span>
+                </p>
+            </div>
+        </div>
+      <div id="answers-container" class="answers-container">
+        <!-- Answer buttons will be generated here from js code -->
+      </div>
+      <div class = "progress-bar">
+        <div id = "progress" class = "progress"></div>
+      </div>
+    </div>
+    <div class="screen" id="result-screen">
+      <h1>Quiz Results</h1>
+      <div class ="result-info">
+        <p>Your final score is: <span id="final-score"></span> out of <span id="total-questions"></span></p>
+        <div id = "result-message"></div>
+      </div>
+        <button id="restart-btn">Restart Quiz</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
